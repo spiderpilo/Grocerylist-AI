@@ -1,8 +1,8 @@
-🛒 GroceryList AI
+# 🛒 GroceryList AI
 
 An AI-assisted grocery list application that suggests items based on your current list. Built with a React frontend and a Node.js backend using the OpenAI API.
 
-✨ Features
+# ✨ Features
 
 Add and remove grocery items
 
@@ -14,7 +14,7 @@ Secure backend — API key stored safely in a .env file
 
 Full-stack folder structure (frontend + backend)
 
-🧠 How It Works
+# 🧠 How It Works
 
 You enter your grocery items in the frontend
 
@@ -27,14 +27,14 @@ AI returns suggestions (commonly paired or related items)
 Suggestions display instantly in the UI
 
 
-🗂 Project Structure
+# 🗂 Project Structure
 
 GroceryListAI/
  ├── frontend/      # React interface
  ├── backend/       # Node.js + Express API
  └── .gitignore     # Hides .env & node_modules
 
-🚀 Running the App Locally
+# 🚀 Running the App Locally
 git clone https://github.com/spiderpilo/grocerylist-ai.git
 cd grocerylist-ai
 
